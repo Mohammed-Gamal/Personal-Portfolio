@@ -1,5 +1,5 @@
 ## Architectural Overview
-
+```
 src/
 ├── components/
 │   ├── layout/
@@ -17,3 +17,4 @@ src/
 │       └── Background.jsx (Three.js logic)
 ├── App.jsx
 └── tailwind.config.js
+```
